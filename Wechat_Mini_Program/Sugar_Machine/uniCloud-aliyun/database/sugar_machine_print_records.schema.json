@@ -1,0 +1,63 @@
+{
+	"bsonType": "object",
+	"required": [
+		"userId",
+		"openid",
+		"orderId",
+		"title",
+		"status",
+		"createdAt",
+		"updatedAt"
+	],
+	"permission": {
+		"read": false,
+		"create": false,
+		"update": false,
+		"delete": false
+	},
+	"properties": {
+		"_id": {
+			"description": "文档ID"
+		},
+		"userId": {
+			"bsonType": "string",
+			"description": "所属用户ID"
+		},
+		"openid": {
+			"bsonType": "string",
+			"description": "微信用户标识"
+		},
+		"orderId": {
+			"bsonType": "string",
+			"description": "关联订单ID"
+		},
+		"title": {
+			"bsonType": "string",
+			"description": "记录标题"
+		},
+		"status": {
+			"bsonType": "string",
+			"description": "制作状态"
+		},
+		"lineArtUrl": {
+			"bsonType": "string",
+			"description": "设备生成的线稿图片地址"
+		},
+		"lineArtType": {
+			"bsonType": "string",
+			"description": "设备生成的线稿图片类型"
+		},
+		"failReason": {
+			"bsonType": "string",
+			"description": "制作失败原因"
+		},
+		"createdAt": {
+			"bsonType": "long",
+			"description": "创建时间"
+		},
+		"updatedAt": {
+			"bsonType": "long",
+			"description": "更新时间"
+		}
+	}
+}

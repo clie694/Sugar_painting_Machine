@@ -1,0 +1,12 @@
+{
+  "name": "internal-sync-task-result",
+  "version": "1.0.0",
+  "cloudfunction-config": {
+    "path": "/api/internal/v1/task-result-sync",
+    "runtime": "Nodejs16"
+  },
+  "dependencies": {
+    "device-service-config": "file:../common/device-service-config"
+  },
+  "extensions": {}
+}

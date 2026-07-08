@@ -1,0 +1,8 @@
+{
+  "name": "device-update-task-status",
+  "version": "1.0.0",
+  "cloudfunction-config": {
+    "path": "/api/device/v1/tasks/status",
+    "runtime": "Nodejs16"
+  }
+}

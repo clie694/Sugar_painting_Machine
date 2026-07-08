@@ -1,0 +1,61 @@
+{
+	"bsonType": "object",
+	"required": [
+		"userId",
+		"openid",
+		"title",
+		"desc",
+		"amount",
+		"expireAt",
+		"status",
+		"createdAt",
+		"updatedAt"
+	],
+	"permission": {
+		"read": false,
+		"create": false,
+		"update": false,
+		"delete": false
+	},
+	"properties": {
+		"_id": {
+			"description": "文档ID"
+		},
+		"userId": {
+			"bsonType": "string",
+			"description": "所属用户ID"
+		},
+		"openid": {
+			"bsonType": "string",
+			"description": "微信用户标识"
+		},
+		"title": {
+			"bsonType": "string",
+			"description": "优惠券标题"
+		},
+		"desc": {
+			"bsonType": "string",
+			"description": "优惠券说明"
+		},
+		"amount": {
+			"bsonType": "int",
+			"description": "优惠金额"
+		},
+		"expireAt": {
+			"bsonType": "string",
+			"description": "过期日期"
+		},
+		"status": {
+			"bsonType": "string",
+			"description": "使用状态"
+		},
+		"createdAt": {
+			"bsonType": "long",
+			"description": "创建时间"
+		},
+		"updatedAt": {
+			"bsonType": "long",
+			"description": "更新时间"
+		}
+	}
+}

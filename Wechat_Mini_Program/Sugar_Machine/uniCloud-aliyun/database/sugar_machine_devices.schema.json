@@ -1,0 +1,81 @@
+{
+	"bsonType": "object",
+	"required": [
+		"deviceId",
+		"deviceSecret",
+		"deviceName",
+		"status",
+		"isOnline",
+		"isMaintenance",
+		"queueCount",
+		"supportedTypes",
+		"createdAt",
+		"updatedAt"
+	],
+	"permission": {
+		"read": false,
+		"create": false,
+		"update": false,
+		"delete": false
+	},
+	"properties": {
+		"_id": {
+			"description": "文档ID"
+		},
+		"deviceId": {
+			"bsonType": "string",
+			"description": "设备唯一标识"
+		},
+		"deviceSecret": {
+			"bsonType": "string",
+			"description": "设备鉴权密钥"
+		},
+		"deviceName": {
+			"bsonType": "string",
+			"description": "设备名称"
+		},
+		"status": {
+			"bsonType": "string",
+			"description": "设备状态，如 idle / busy / offline / maintenance"
+		},
+		"isOnline": {
+			"bsonType": "bool",
+			"description": "设备是否在线"
+		},
+		"isMaintenance": {
+			"bsonType": "bool",
+			"description": "是否维护中"
+		},
+		"lastHeartbeatAt": {
+			"bsonType": "long",
+			"description": "最近心跳时间"
+		},
+		"lastFetchAt": {
+			"bsonType": "long",
+			"description": "最近一次取任务时间"
+		},
+		"currentTaskId": {
+			"bsonType": "string",
+			"description": "当前执行任务ID"
+		},
+		"queueCount": {
+			"bsonType": "int",
+			"description": "设备当前排队数量"
+		},
+		"supportedTypes": {
+			"bsonType": "array",
+			"description": "设备支持的制作类型",
+			"items": {
+				"bsonType": "string"
+			}
+		},
+		"createdAt": {
+			"bsonType": "long",
+			"description": "创建时间"
+		},
+		"updatedAt": {
+			"bsonType": "long",
+			"description": "更新时间"
+		}
+	}
+}

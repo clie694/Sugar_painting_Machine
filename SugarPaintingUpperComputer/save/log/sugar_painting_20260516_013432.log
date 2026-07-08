@@ -1,0 +1,231 @@
+2026-05-16 01:34:32,073 - INFO - 系统启动成功，日志系统已初始化
+2026-05-16 01:34:32,074 - INFO - 后台日志文件: F:/Match/Project/Sugar_painting/save/log/sugar_painting_20260516_013432.log
+2026-05-16 01:34:44,841 - INFO - === generate_image 开始 ===
+2026-05-16 01:34:44,842 - INFO - 开始生成图片，描述：哆唻A梦
+2026-05-16 01:34:44,846 - INFO - AI生成尺寸：300x200px；GCode按原稳定比例转换，不再强制拉满主体外接框
+2026-05-16 01:34:44,855 - INFO - 本次生成配置文件: F:/Match/Project/Sugar_painting/Code/gcode_settings.json
+2026-05-16 01:34:44,858 - INFO - 本次ComfyUI地址: http://127.0.0.1:8000/api
+2026-05-16 01:34:44,859 - INFO - 本次生成保存根目录: F:/Match/Project/Sugar_painting/Code
+2026-05-16 01:34:44,859 - INFO - 本次AI图片目录: F:/Match/Project/Sugar_painting/save/Cus_image
+2026-05-16 01:34:44,859 - INFO - 本次GCode目录: F:/Match/Project/Sugar_painting/save/Cus_code
+2026-05-16 01:34:44,860 - INFO - 本次预览目录: F:/Match/Project/Sugar_painting/save/preview
+2026-05-16 01:34:44,860 - INFO - 本次后台日志文件: F:/Match/Project/Sugar_painting/save/log/sugar_painting_20260516_013432.log
+2026-05-16 01:34:44,862 - INFO - 生成线程已启动
+2026-05-16 01:34:44,865 - INFO - 生成进度: 正在连接ComfyUI服务...
+
+===== code_demo stdout 2026-05-16 01:35:26 =====
+当前图片编号: 69
+本次使用配置: comfyui=http://127.0.0.1:8000/api
+本次保存目录: image=F:/Match/Project/Sugar_painting/save/Cus_image, gcode=F:/Match/Project/Sugar_painting/save/Cus_code, preview=F:/Match/Project/Sugar_painting/save/preview
+开始生成图片... (尺寸: 300x200)
+本次ComfyUI seed: 360120609602967450
+用户输入prompt: 哆唻A梦
+本次ComfyUI prompt: 无背景、无颜色的哆唻A梦
+提交成功: b4946298-1eaf-42a3-888c-266d0e07417f
+生成完成: ComfyUI_00042_.png
+已保存: F:/Match/Project/Sugar_painting/save/Cus_image/create_image69.png
+图片路径: F:\Match\Project\Sugar_painting\save\Cus_image\create_image69.png
+开始生成GCode...
+反二值化预览图已保存至: F:/Match/Project/Sugar_painting/save/preview/preview_create_image69.png
+GCode生成完成: F:\Match\Project\Sugar_painting\save\Cus_image\create_image69.txt
+GCode已保存到gcode文件夹: F:/Match/Project/Sugar_painting/save/Cus_code/create_gcode69.txt
+2026-05-16 01:35:26,999 - INFO - 图像与GCode生成完成，详细输出已写入后台日志
+2026-05-16 01:35:27,047 - INFO - 生成进度: 生成完成，正在处理...
+2026-05-16 01:35:27,055 - INFO - === 生成完成，编号: 69 ===
+2026-05-16 01:35:27,075 - INFO - 预估结果: 路径=3195.9mm, E=1221.627mm, 耗材=12.216ml, 时间=233.1s, 费用=¥2.83
+2026-05-16 01:35:27,079 - INFO - 查看预览
+2026-05-16 01:35:27,083 - INFO - 找到6个反二值化预览图片:
+2026-05-16 01:35:27,086 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image64.png - 修改时间: 2026-05-13 11:56:15
+2026-05-16 01:35:27,087 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image65.png - 修改时间: 2026-05-13 12:25:28
+2026-05-16 01:35:27,087 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image66.png - 修改时间: 2026-05-16 01:29:26
+2026-05-16 01:35:27,088 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image67.png - 修改时间: 2026-05-16 01:29:56
+2026-05-16 01:35:27,089 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image68.png - 修改时间: 2026-05-16 01:30:41
+2026-05-16 01:35:27,089 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image69.png - 修改时间: 2026-05-16 01:35:26
+2026-05-16 01:35:27,089 - INFO - 最新的反二值化预览图片: F:/Match/Project/Sugar_painting/save/preview/preview_create_image69.png - 修改时间: 2026-05-16 01:35:26
+2026-05-16 01:35:27,104 - INFO - 反二值化预览图片显示成功
+2026-05-16 01:35:30,208 - INFO - === generate_image 开始 ===
+2026-05-16 01:35:32,015 - INFO - 用户确认重新生成
+2026-05-16 01:35:32,019 - INFO - 开始生成图片，描述：哆唻A梦
+2026-05-16 01:35:32,019 - INFO - AI生成尺寸：300x200px；GCode按原稳定比例转换，不再强制拉满主体外接框
+2026-05-16 01:35:32,021 - INFO - 本次生成配置文件: F:/Match/Project/Sugar_painting/Code/gcode_settings.json
+2026-05-16 01:35:32,021 - INFO - 本次ComfyUI地址: http://127.0.0.1:8000/api
+2026-05-16 01:35:32,021 - INFO - 本次生成保存根目录: F:/Match/Project/Sugar_painting/Code
+2026-05-16 01:35:32,021 - INFO - 本次AI图片目录: F:/Match/Project/Sugar_painting/save/Cus_image
+2026-05-16 01:35:32,021 - INFO - 本次GCode目录: F:/Match/Project/Sugar_painting/save/Cus_code
+2026-05-16 01:35:32,021 - INFO - 本次预览目录: F:/Match/Project/Sugar_painting/save/preview
+2026-05-16 01:35:32,021 - INFO - 本次后台日志文件: F:/Match/Project/Sugar_painting/save/log/sugar_painting_20260516_013432.log
+2026-05-16 01:35:32,024 - INFO - 生成线程已启动
+2026-05-16 01:35:32,034 - INFO - 生成进度: 正在连接ComfyUI服务...
+
+===== code_demo stdout 2026-05-16 01:35:38 =====
+当前图片编号: 70
+本次使用配置: comfyui=http://127.0.0.1:8000/api
+本次保存目录: image=F:/Match/Project/Sugar_painting/save/Cus_image, gcode=F:/Match/Project/Sugar_painting/save/Cus_code, preview=F:/Match/Project/Sugar_painting/save/preview
+开始生成图片... (尺寸: 300x200)
+本次ComfyUI seed: 6411185976071575483
+用户输入prompt: 哆唻A梦
+本次ComfyUI prompt: 无背景、无颜色的哆唻A梦
+提交成功: 7940f63d-973a-4ecc-82ab-edace36c6f59
+生成完成: ComfyUI_00043_.png
+已保存: F:/Match/Project/Sugar_painting/save/Cus_image/create_image70.png
+图片路径: F:\Match\Project\Sugar_painting\save\Cus_image\create_image70.png
+开始生成GCode...
+反二值化预览图已保存至: F:/Match/Project/Sugar_painting/save/preview/preview_create_image70.png
+GCode生成完成: F:\Match\Project\Sugar_painting\save\Cus_image\create_image70.txt
+GCode已保存到gcode文件夹: F:/Match/Project/Sugar_painting/save/Cus_code/create_gcode70.txt
+2026-05-16 01:35:38,271 - INFO - 图像与GCode生成完成，详细输出已写入后台日志
+2026-05-16 01:35:38,275 - INFO - 生成进度: 生成完成，正在处理...
+2026-05-16 01:35:38,276 - INFO - === 生成完成，编号: 70 ===
+2026-05-16 01:35:38,287 - INFO - 预估结果: 路径=3181.6mm, E=1215.026mm, 耗材=12.150ml, 时间=226.3s, 费用=¥2.81
+2026-05-16 01:35:38,287 - INFO - 查看预览
+2026-05-16 01:35:38,288 - INFO - 找到7个反二值化预览图片:
+2026-05-16 01:35:38,288 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image64.png - 修改时间: 2026-05-13 11:56:15
+2026-05-16 01:35:38,289 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image65.png - 修改时间: 2026-05-13 12:25:28
+2026-05-16 01:35:38,289 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image66.png - 修改时间: 2026-05-16 01:29:26
+2026-05-16 01:35:38,289 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image67.png - 修改时间: 2026-05-16 01:29:56
+2026-05-16 01:35:38,289 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image68.png - 修改时间: 2026-05-16 01:30:41
+2026-05-16 01:35:38,290 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image69.png - 修改时间: 2026-05-16 01:35:26
+2026-05-16 01:35:38,290 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image70.png - 修改时间: 2026-05-16 01:35:38
+2026-05-16 01:35:38,290 - INFO - 最新的反二值化预览图片: F:/Match/Project/Sugar_painting/save/preview/preview_create_image70.png - 修改时间: 2026-05-16 01:35:38
+2026-05-16 01:35:38,293 - INFO - 反二值化预览图片显示成功
+2026-05-16 01:35:47,640 - INFO - === generate_image 开始 ===
+2026-05-16 01:35:48,892 - INFO - 用户确认重新生成
+2026-05-16 01:35:48,893 - INFO - 开始生成图片，描述：哆唻A梦
+2026-05-16 01:35:48,893 - INFO - AI生成尺寸：300x200px；GCode按原稳定比例转换，不再强制拉满主体外接框
+2026-05-16 01:35:48,894 - INFO - 本次生成配置文件: F:/Match/Project/Sugar_painting/Code/gcode_settings.json
+2026-05-16 01:35:48,894 - INFO - 本次ComfyUI地址: http://127.0.0.1:8000/api
+2026-05-16 01:35:48,894 - INFO - 本次生成保存根目录: F:/Match/Project/Sugar_painting/Code
+2026-05-16 01:35:48,895 - INFO - 本次AI图片目录: F:/Match/Project/Sugar_painting/save/Cus_image
+2026-05-16 01:35:48,895 - INFO - 本次GCode目录: F:/Match/Project/Sugar_painting/save/Cus_code
+2026-05-16 01:35:48,895 - INFO - 本次预览目录: F:/Match/Project/Sugar_painting/save/preview
+2026-05-16 01:35:48,895 - INFO - 本次后台日志文件: F:/Match/Project/Sugar_painting/save/log/sugar_painting_20260516_013432.log
+2026-05-16 01:35:48,896 - INFO - 生成线程已启动
+2026-05-16 01:35:48,911 - INFO - 生成进度: 正在连接ComfyUI服务...
+
+===== code_demo stdout 2026-05-16 01:35:55 =====
+当前图片编号: 71
+本次使用配置: comfyui=http://127.0.0.1:8000/api
+本次保存目录: image=F:/Match/Project/Sugar_painting/save/Cus_image, gcode=F:/Match/Project/Sugar_painting/save/Cus_code, preview=F:/Match/Project/Sugar_painting/save/preview
+开始生成图片... (尺寸: 300x200)
+本次ComfyUI seed: 3270419986556973191
+用户输入prompt: 哆唻A梦
+本次ComfyUI prompt: 无背景、无颜色的哆唻A梦
+提交成功: 602a8647-1ff2-49e4-aaf4-63d55cb295df
+生成完成: ComfyUI_00044_.png
+已保存: F:/Match/Project/Sugar_painting/save/Cus_image/create_image71.png
+图片路径: F:\Match\Project\Sugar_painting\save\Cus_image\create_image71.png
+开始生成GCode...
+反二值化预览图已保存至: F:/Match/Project/Sugar_painting/save/preview/preview_create_image71.png
+GCode生成完成: F:\Match\Project\Sugar_painting\save\Cus_image\create_image71.txt
+GCode已保存到gcode文件夹: F:/Match/Project/Sugar_painting/save/Cus_code/create_gcode71.txt
+2026-05-16 01:35:55,150 - INFO - 图像与GCode生成完成，详细输出已写入后台日志
+2026-05-16 01:35:55,153 - INFO - 生成进度: 生成完成，正在处理...
+2026-05-16 01:35:55,153 - INFO - === 生成完成，编号: 71 ===
+2026-05-16 01:35:55,169 - INFO - 预估结果: 路径=5310.1mm, E=2031.453mm, 耗材=20.315ml, 时间=395.7s, 费用=¥4.72
+2026-05-16 01:35:55,169 - INFO - 查看预览
+2026-05-16 01:35:55,170 - INFO - 找到8个反二值化预览图片:
+2026-05-16 01:35:55,170 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image64.png - 修改时间: 2026-05-13 11:56:15
+2026-05-16 01:35:55,170 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image65.png - 修改时间: 2026-05-13 12:25:28
+2026-05-16 01:35:55,170 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image66.png - 修改时间: 2026-05-16 01:29:26
+2026-05-16 01:35:55,171 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image67.png - 修改时间: 2026-05-16 01:29:56
+2026-05-16 01:35:55,171 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image68.png - 修改时间: 2026-05-16 01:30:41
+2026-05-16 01:35:55,171 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image69.png - 修改时间: 2026-05-16 01:35:26
+2026-05-16 01:35:55,171 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image70.png - 修改时间: 2026-05-16 01:35:38
+2026-05-16 01:35:55,171 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image71.png - 修改时间: 2026-05-16 01:35:55
+2026-05-16 01:35:55,172 - INFO - 最新的反二值化预览图片: F:/Match/Project/Sugar_painting/save/preview/preview_create_image71.png - 修改时间: 2026-05-16 01:35:55
+2026-05-16 01:35:55,173 - INFO - 反二值化预览图片显示成功
+2026-05-16 01:36:11,480 - INFO - === generate_image 开始 ===
+2026-05-16 01:36:13,907 - INFO - 用户确认重新生成
+2026-05-16 01:36:13,908 - INFO - 开始生成图片，描述：蜡笔小新
+2026-05-16 01:36:13,912 - INFO - AI生成尺寸：300x200px；GCode按原稳定比例转换，不再强制拉满主体外接框
+2026-05-16 01:36:13,913 - INFO - 本次生成配置文件: F:/Match/Project/Sugar_painting/Code/gcode_settings.json
+2026-05-16 01:36:13,913 - INFO - 本次ComfyUI地址: http://127.0.0.1:8000/api
+2026-05-16 01:36:13,914 - INFO - 本次生成保存根目录: F:/Match/Project/Sugar_painting/Code
+2026-05-16 01:36:13,914 - INFO - 本次AI图片目录: F:/Match/Project/Sugar_painting/save/Cus_image
+2026-05-16 01:36:13,914 - INFO - 本次GCode目录: F:/Match/Project/Sugar_painting/save/Cus_code
+2026-05-16 01:36:13,914 - INFO - 本次预览目录: F:/Match/Project/Sugar_painting/save/preview
+2026-05-16 01:36:13,915 - INFO - 本次后台日志文件: F:/Match/Project/Sugar_painting/save/log/sugar_painting_20260516_013432.log
+2026-05-16 01:36:13,915 - INFO - 生成线程已启动
+2026-05-16 01:36:13,923 - INFO - 生成进度: 正在连接ComfyUI服务...
+
+===== code_demo stdout 2026-05-16 01:36:53 =====
+当前图片编号: 72
+本次使用配置: comfyui=http://127.0.0.1:8000/api
+本次保存目录: image=F:/Match/Project/Sugar_painting/save/Cus_image, gcode=F:/Match/Project/Sugar_painting/save/Cus_code, preview=F:/Match/Project/Sugar_painting/save/preview
+开始生成图片... (尺寸: 300x200)
+本次ComfyUI seed: 1855721724481779307
+用户输入prompt: 蜡笔小新
+本次ComfyUI prompt: 无背景、无颜色的蜡笔小新
+提交成功: 4da9386a-4ec1-4cec-85d4-f27eb6452ce9
+生成完成: ComfyUI_00045_.png
+已保存: F:/Match/Project/Sugar_painting/save/Cus_image/create_image72.png
+图片路径: F:\Match\Project\Sugar_painting\save\Cus_image\create_image72.png
+开始生成GCode...
+反二值化预览图已保存至: F:/Match/Project/Sugar_painting/save/preview/preview_create_image72.png
+GCode生成完成: F:\Match\Project\Sugar_painting\save\Cus_image\create_image72.txt
+GCode已保存到gcode文件夹: F:/Match/Project/Sugar_painting/save/Cus_code/create_gcode72.txt
+2026-05-16 01:36:53,345 - INFO - 图像与GCode生成完成，详细输出已写入后台日志
+2026-05-16 01:36:53,372 - INFO - 生成进度: 生成完成，正在处理...
+2026-05-16 01:36:53,379 - INFO - === 生成完成，编号: 72 ===
+2026-05-16 01:36:53,391 - INFO - 预估结果: 路径=2152.9mm, E=822.295mm, 耗材=8.223ml, 时间=157.3s, 费用=¥1.91
+2026-05-16 01:36:53,391 - INFO - 查看预览
+2026-05-16 01:36:53,393 - INFO - 找到9个反二值化预览图片:
+2026-05-16 01:36:53,393 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image64.png - 修改时间: 2026-05-13 11:56:15
+2026-05-16 01:36:53,394 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image65.png - 修改时间: 2026-05-13 12:25:28
+2026-05-16 01:36:53,394 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image66.png - 修改时间: 2026-05-16 01:29:26
+2026-05-16 01:36:53,395 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image67.png - 修改时间: 2026-05-16 01:29:56
+2026-05-16 01:36:53,396 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image68.png - 修改时间: 2026-05-16 01:30:41
+2026-05-16 01:36:53,396 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image69.png - 修改时间: 2026-05-16 01:35:26
+2026-05-16 01:36:53,397 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image70.png - 修改时间: 2026-05-16 01:35:38
+2026-05-16 01:36:53,397 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image71.png - 修改时间: 2026-05-16 01:35:55
+2026-05-16 01:36:53,399 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image72.png - 修改时间: 2026-05-16 01:36:53
+2026-05-16 01:36:53,399 - INFO - 最新的反二值化预览图片: F:/Match/Project/Sugar_painting/save/preview/preview_create_image72.png - 修改时间: 2026-05-16 01:36:53
+2026-05-16 01:36:53,410 - INFO - 反二值化预览图片显示成功
+2026-05-16 01:36:58,841 - INFO - === generate_image 开始 ===
+2026-05-16 01:37:01,206 - INFO - 用户确认重新生成
+2026-05-16 01:37:01,209 - INFO - 开始生成图片，描述：蜡笔小新
+2026-05-16 01:37:01,209 - INFO - AI生成尺寸：300x200px；GCode按原稳定比例转换，不再强制拉满主体外接框
+2026-05-16 01:37:01,210 - INFO - 本次生成配置文件: F:/Match/Project/Sugar_painting/Code/gcode_settings.json
+2026-05-16 01:37:01,211 - INFO - 本次ComfyUI地址: http://127.0.0.1:8000/api
+2026-05-16 01:37:01,211 - INFO - 本次生成保存根目录: F:/Match/Project/Sugar_painting/Code
+2026-05-16 01:37:01,211 - INFO - 本次AI图片目录: F:/Match/Project/Sugar_painting/save/Cus_image
+2026-05-16 01:37:01,213 - INFO - 本次GCode目录: F:/Match/Project/Sugar_painting/save/Cus_code
+2026-05-16 01:37:01,213 - INFO - 本次预览目录: F:/Match/Project/Sugar_painting/save/preview
+2026-05-16 01:37:01,213 - INFO - 本次后台日志文件: F:/Match/Project/Sugar_painting/save/log/sugar_painting_20260516_013432.log
+2026-05-16 01:37:01,218 - INFO - 生成线程已启动
+2026-05-16 01:37:01,226 - INFO - 生成进度: 正在连接ComfyUI服务...
+
+===== code_demo stdout 2026-05-16 01:37:07 =====
+当前图片编号: 73
+本次使用配置: comfyui=http://127.0.0.1:8000/api
+本次保存目录: image=F:/Match/Project/Sugar_painting/save/Cus_image, gcode=F:/Match/Project/Sugar_painting/save/Cus_code, preview=F:/Match/Project/Sugar_painting/save/preview
+开始生成图片... (尺寸: 300x200)
+本次ComfyUI seed: 1809122487995664381
+用户输入prompt: 蜡笔小新
+本次ComfyUI prompt: 无背景、无颜色的蜡笔小新
+提交成功: deb48c51-eadb-4e05-bfa1-e359caf8093c
+生成完成: ComfyUI_00046_.png
+已保存: F:/Match/Project/Sugar_painting/save/Cus_image/create_image73.png
+图片路径: F:\Match\Project\Sugar_painting\save\Cus_image\create_image73.png
+开始生成GCode...
+反二值化预览图已保存至: F:/Match/Project/Sugar_painting/save/preview/preview_create_image73.png
+GCode生成完成: F:\Match\Project\Sugar_painting\save\Cus_image\create_image73.txt
+GCode已保存到gcode文件夹: F:/Match/Project/Sugar_painting/save/Cus_code/create_gcode73.txt
+2026-05-16 01:37:07,466 - INFO - 图像与GCode生成完成，详细输出已写入后台日志
+2026-05-16 01:37:07,469 - INFO - 生成进度: 生成完成，正在处理...
+2026-05-16 01:37:07,470 - INFO - === 生成完成，编号: 73 ===
+2026-05-16 01:37:07,480 - INFO - 预估结果: 路径=2748.5mm, E=1048.046mm, 耗材=10.480ml, 时间=194.0s, 费用=¥2.42
+2026-05-16 01:37:07,480 - INFO - 查看预览
+2026-05-16 01:37:07,481 - INFO - 找到10个反二值化预览图片:
+2026-05-16 01:37:07,481 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image64.png - 修改时间: 2026-05-13 11:56:15
+2026-05-16 01:37:07,482 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image65.png - 修改时间: 2026-05-13 12:25:28
+2026-05-16 01:37:07,482 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image66.png - 修改时间: 2026-05-16 01:29:26
+2026-05-16 01:37:07,482 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image67.png - 修改时间: 2026-05-16 01:29:56
+2026-05-16 01:37:07,482 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image68.png - 修改时间: 2026-05-16 01:30:41
+2026-05-16 01:37:07,482 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image69.png - 修改时间: 2026-05-16 01:35:26
+2026-05-16 01:37:07,483 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image70.png - 修改时间: 2026-05-16 01:35:38
+2026-05-16 01:37:07,483 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image71.png - 修改时间: 2026-05-16 01:35:55
+2026-05-16 01:37:07,483 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image72.png - 修改时间: 2026-05-16 01:36:53
+2026-05-16 01:37:07,484 - INFO -   F:/Match/Project/Sugar_painting/save/preview/preview_create_image73.png - 修改时间: 2026-05-16 01:37:07
+2026-05-16 01:37:07,485 - INFO - 最新的反二值化预览图片: F:/Match/Project/Sugar_painting/save/preview/preview_create_image73.png - 修改时间: 2026-05-16 01:37:07
+2026-05-16 01:37:07,487 - INFO - 反二值化预览图片显示成功

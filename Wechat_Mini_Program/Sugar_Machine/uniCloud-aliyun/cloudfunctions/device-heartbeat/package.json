@@ -1,0 +1,8 @@
+{
+  "name": "device-heartbeat",
+  "version": "1.0.0",
+  "cloudfunction-config": {
+    "path": "/api/device/v1/heartbeat",
+    "runtime": "Nodejs16"
+  }
+}

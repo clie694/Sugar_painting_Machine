@@ -1,0 +1,65 @@
+{
+   "pages": [
+      {
+         "path": "pages/login/index",
+         "style": {
+            "navigationStyle": "custom"
+         }
+      },
+      {
+         "path": "pages/index/index",
+         "style": {
+            "navigationBarTitleText": "糖画绘语"
+         }
+      },
+      {
+         "path": "pages/pattern-detail/index",
+         "style": {
+            "navigationBarTitleText": "图案详情"
+         }
+      },
+      {
+         "path": "pages/text-art/index",
+         "style": {
+            "navigationBarTitleText": "文字入画"
+         }
+      },
+      {
+         "path": "pages/image-art/index",
+         "style": {
+            "navigationBarTitleText": "图片绘创"
+         }
+      },
+      {
+         "path": "pages/profile/index",
+         "style": {
+            "navigationBarTitleText": "个人中心"
+         }
+      },
+      {
+         "path": "pages/orders/index",
+         "style": {
+            "navigationBarTitleText": "我的订单"
+         }
+      },
+      {
+         "path": "pages/records/index",
+         "style": {
+            "navigationBarTitleText": "打印记录"
+         }
+      },
+	  {
+		 "path": "pages/coupons/index",
+		 "style": {
+			"navigationBarTitleText": "我的优惠券"
+		 }
+	  }
+	],
+   "globalStyle": {
+      "navigationBarTextStyle": "black",
+      "navigationBarTitleText": "糖画绘语",
+      "navigationBarBackgroundColor": "#FCFAF6",
+      "backgroundColor": "#FCFAF6"
+   },
+   "uniIdRouter": {}
+}

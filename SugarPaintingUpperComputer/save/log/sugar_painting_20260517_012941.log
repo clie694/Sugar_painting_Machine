@@ -1,0 +1,37 @@
+2026-05-17 01:29:41,906 - INFO - 系统启动成功，日志系统已初始化
+2026-05-17 01:29:41,906 - INFO - 后台日志文件: F:/Match/Project/Sugar_painting/save/log/sugar_painting_20260517_012941.log
+2026-05-17 01:29:44,748 - INFO - 切换到页面: 1
+2026-05-17 01:29:44,752 - INFO - 开始加载图库图片...
+2026-05-17 01:29:44,754 - INFO - 图片目录: F:/Match/Project/Sugar_painting/Cus_images
+2026-05-17 01:29:44,755 - INFO - 目录是否存在: True
+2026-05-17 01:29:44,757 - INFO - 目录中实际存在的文件: ['ComfyUI_00020_.png', 'photo1.jpg', 'photo10.jpg', 'photo2.jpg', 'photo3.jpg', 'photo4.jpg', 'photo5.jpg', 'photo6.jpg', 'photo7.jpg', 'photo8.jpg', 'photo9.jpg']
+2026-05-17 01:29:44,763 - INFO - 检查图片 1: F:/Match/Project/Sugar_painting/Cus_images/photo1.jpg, 存在: True
+2026-05-17 01:29:44,782 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo1.jpg
+2026-05-17 01:29:44,783 - INFO - 检查图片 2: F:/Match/Project/Sugar_painting/Cus_images/photo2.jpg, 存在: True
+2026-05-17 01:29:44,790 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo2.jpg
+2026-05-17 01:29:44,790 - INFO - 检查图片 3: F:/Match/Project/Sugar_painting/Cus_images/photo3.jpg, 存在: True
+2026-05-17 01:29:44,796 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo3.jpg
+2026-05-17 01:29:44,796 - INFO - 检查图片 4: F:/Match/Project/Sugar_painting/Cus_images/photo4.jpg, 存在: True
+2026-05-17 01:29:44,806 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo4.jpg
+2026-05-17 01:29:44,807 - INFO - 检查图片 5: F:/Match/Project/Sugar_painting/Cus_images/photo5.jpg, 存在: True
+2026-05-17 01:29:44,809 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo5.jpg
+2026-05-17 01:29:44,810 - INFO - 检查图片 6: F:/Match/Project/Sugar_painting/Cus_images/photo6.jpg, 存在: True
+2026-05-17 01:29:44,818 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo6.jpg
+2026-05-17 01:29:44,820 - INFO - 检查图片 7: F:/Match/Project/Sugar_painting/Cus_images/photo7.jpg, 存在: True
+2026-05-17 01:29:44,828 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo7.jpg
+2026-05-17 01:29:44,828 - INFO - 检查图片 8: F:/Match/Project/Sugar_painting/Cus_images/photo8.jpg, 存在: True
+2026-05-17 01:29:44,839 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo8.jpg
+2026-05-17 01:29:44,839 - INFO - 检查图片 9: F:/Match/Project/Sugar_painting/Cus_images/photo9.jpg, 存在: True
+2026-05-17 01:29:44,846 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo9.jpg
+2026-05-17 01:29:44,847 - INFO - 检查图片 10: F:/Match/Project/Sugar_painting/Cus_images/photo10.jpg, 存在: True
+2026-05-17 01:29:44,857 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo10.jpg
+2026-05-17 01:29:44,858 - INFO - 图库图片加载完成
+2026-05-17 01:29:49,351 - INFO - === on_gallery_item_clicked 被调用，index=5 ===
+2026-05-17 01:29:49,357 - INFO - 结果图片路径: F:/Match/Project/Sugar_painting/Cus_output/photo6_result.jpg
+2026-05-17 01:29:49,358 - INFO - 结果图片是否存在: True
+2026-05-17 01:29:49,399 - INFO - 显示反二值化图片成功: F:/Match/Project/Sugar_painting/Cus_output/photo6_result.jpg
+2026-05-17 01:29:51,070 - INFO - 图库确定按钮被点击
+2026-05-17 01:29:51,073 - INFO - 当前选择的图片索引: 5
+2026-05-17 01:29:51,075 - INFO - GCode文件路径: F:/Match/Project/Sugar_painting/save/Cus_code/photo6_output.txt
+2026-05-17 01:29:51,075 - INFO - GCode文件是否存在: False
+2026-05-17 01:29:51,076 - INFO - GCode文件不存在: F:/Match/Project/Sugar_painting/save/Cus_code/photo6_output.txt

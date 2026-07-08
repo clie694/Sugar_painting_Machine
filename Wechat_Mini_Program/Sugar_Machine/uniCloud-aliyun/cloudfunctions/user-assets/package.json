@@ -1,0 +1,7 @@
+{
+  "name": "user-assets",
+  "dependencies": {
+    "device-service-config": "file:../common/device-service-config"
+  },
+  "extensions": {}
+}

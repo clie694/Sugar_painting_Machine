@@ -1,0 +1,8 @@
+{
+  "name": "device-fetch-next-task",
+  "version": "1.0.0",
+  "cloudfunction-config": {
+    "path": "/api/device/v1/tasks/next",
+    "runtime": "Nodejs16"
+  }
+}

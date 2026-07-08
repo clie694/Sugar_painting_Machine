@@ -1,0 +1,20 @@
+{
+  "e_factor": 0.38,
+  "z_up": 48.0,
+  "z_down": 58.0,
+  "material_ml_per_e_mm": 0.01,
+  "material_price_yuan_per_ml": 0.2,
+  "machine_price_yuan_per_min": 0.0,
+  "base_service_fee_yuan": 0.0,
+  "serial_line_overhead_sec": 0.02,
+  "reset_overhead_sec": 5.0,
+  "comfyui_base_url": "https://u767818-7781bf07aba3.bjb2.seetacloud.com:8443/",
+  "generation_root_dir": "F:/Match/Project/Sugar_painting/Code",
+  "workflow_path": "F:/Match/Project/Sugar_painting/save/workflow/z-image_turbo_fix.json",
+  "image_output_dir": "F:/Match/Project/Sugar_painting/save/Cus_image",
+  "gcode_output_dir": "F:/Match/Project/Sugar_painting/save/Cus_code",
+  "preview_output_dir": "F:/Match/Project/Sugar_painting/save/preview",
+  "backend_log_dir": "F:/Match/Project/Sugar_painting/save/log",
+  "gallery_image_dir": "F:/Match/Project/Sugar_painting/Cus_images",
+  "gallery_result_dir": "F:/Match/Project/Sugar_painting/Cus_output"
+}

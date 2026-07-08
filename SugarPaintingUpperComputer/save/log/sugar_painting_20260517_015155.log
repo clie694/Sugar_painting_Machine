@@ -1,0 +1,6 @@
+2026-05-17 01:51:55,226 - INFO - 系统启动成功，日志系统已初始化
+2026-05-17 01:51:55,226 - INFO - 后台日志文件: F:/Match/Project/Sugar_painting/save/log/sugar_painting_20260517_015155.log
+2026-05-17 01:52:09,270 - INFO - 切换到页面: 3
+2026-05-17 01:52:09,287 - INFO - 调试参数已读取
+2026-05-17 01:52:12,171 - INFO - 切换到页面: 0
+2026-05-17 01:52:12,172 - INFO - 暂无可预估的GCode文件: F:/Match/Project/Sugar_painting/save/Cus_code/create_gcode78.txt

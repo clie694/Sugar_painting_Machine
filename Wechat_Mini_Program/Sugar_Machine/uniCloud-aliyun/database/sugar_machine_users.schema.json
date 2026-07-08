@@ -1,0 +1,59 @@
+{
+	"bsonType": "object",
+	"required": [
+		"openid",
+		"nickName",
+		"sessionToken",
+		"sessionExpireAt",
+		"lastLoginAt",
+		"createdAt",
+		"updatedAt"
+	],
+	"permission": {
+		"read": false,
+		"create": false,
+		"update": false,
+		"delete": false
+	},
+	"properties": {
+		"_id": {
+			"description": "文档ID"
+		},
+		"openid": {
+			"bsonType": "string",
+			"description": "微信用户唯一标识"
+		},
+		"unionid": {
+			"bsonType": "string",
+			"description": "微信开放平台统一标识"
+		},
+		"nickName": {
+			"bsonType": "string",
+			"description": "用户昵称"
+		},
+		"avatarUrl": {
+			"bsonType": "string",
+			"description": "用户头像"
+		},
+		"sessionToken": {
+			"bsonType": "string",
+			"description": "登录态令牌"
+		},
+		"sessionExpireAt": {
+			"bsonType": "long",
+			"description": "登录态过期时间戳"
+		},
+		"lastLoginAt": {
+			"bsonType": "long",
+			"description": "最近登录时间"
+		},
+		"createdAt": {
+			"bsonType": "long",
+			"description": "创建时间"
+		},
+		"updatedAt": {
+			"bsonType": "long",
+			"description": "更新时间"
+		}
+	}
+}

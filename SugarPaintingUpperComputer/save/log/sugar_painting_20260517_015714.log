@@ -1,0 +1,66 @@
+2026-05-17 01:57:14,903 - INFO - 系统启动成功，日志系统已初始化
+2026-05-17 01:57:14,904 - INFO - 后台日志文件: F:/Match/Project/Sugar_painting/save/log/sugar_painting_20260517_015714.log
+2026-05-17 01:57:26,715 - INFO - === generate_image 开始 ===
+2026-05-17 01:57:26,716 - INFO - 开始生成图片，描述：哆唻A梦
+2026-05-17 01:57:26,717 - INFO - AI生成尺寸：300x200px；GCode按原稳定比例转换，不再强制拉满主体外接框
+2026-05-17 01:57:26,719 - INFO - 本次生成配置文件: F:/Match/Project/Sugar_painting/Code/gcode_settings.json
+2026-05-17 01:57:26,724 - INFO - 本次ComfyUI地址: http://127.0.0.1:6006/api
+2026-05-17 01:57:26,724 - INFO - 本次生成保存根目录: F:/Match/Project/Sugar_painting/Code
+2026-05-17 01:57:26,724 - INFO - 本次AI图片目录: F:/Match/Project/Sugar_painting/save/Cus_image
+2026-05-17 01:57:26,724 - INFO - 本次GCode目录: F:/Match/Project/Sugar_painting/save/Cus_code
+2026-05-17 01:57:26,724 - INFO - 本次预览目录: F:/Match/Project/Sugar_painting/save/preview
+2026-05-17 01:57:26,725 - INFO - 本次后台日志文件: F:/Match/Project/Sugar_painting/save/log/sugar_painting_20260517_015714.log
+2026-05-17 01:57:26,725 - INFO - 生成线程已启动
+2026-05-17 01:57:26,730 - INFO - 生成进度: 正在连接ComfyUI服务...
+2026-05-17 01:57:28,830 - INFO - 切换到页面: 1
+2026-05-17 01:57:28,834 - INFO - 开始加载图库图片...
+2026-05-17 01:57:28,835 - INFO - 图片目录: F:/Match/Project/Sugar_painting/Cus_images
+2026-05-17 01:57:28,835 - INFO - 目录是否存在: True
+2026-05-17 01:57:28,836 - INFO - 目录中实际存在的文件: ['ComfyUI_00020_.png', 'photo1.jpg', 'photo10.jpg', 'photo2.jpg', 'photo3.jpg', 'photo4.jpg', 'photo5.jpg', 'photo6.jpg', 'photo7.jpg', 'photo8.jpg', 'photo9.jpg']
+2026-05-17 01:57:28,837 - INFO - 检查图片 1: F:/Match/Project/Sugar_painting/Cus_images/photo1.jpg, 存在: True
+2026-05-17 01:57:28,850 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo1.jpg
+2026-05-17 01:57:28,851 - INFO - 检查图片 2: F:/Match/Project/Sugar_painting/Cus_images/photo2.jpg, 存在: True
+2026-05-17 01:57:28,859 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo2.jpg
+2026-05-17 01:57:28,859 - INFO - 检查图片 3: F:/Match/Project/Sugar_painting/Cus_images/photo3.jpg, 存在: True
+2026-05-17 01:57:28,867 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo3.jpg
+2026-05-17 01:57:28,868 - INFO - 检查图片 4: F:/Match/Project/Sugar_painting/Cus_images/photo4.jpg, 存在: True
+2026-05-17 01:57:28,879 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo4.jpg
+2026-05-17 01:57:28,880 - INFO - 检查图片 5: F:/Match/Project/Sugar_painting/Cus_images/photo5.jpg, 存在: True
+2026-05-17 01:57:28,882 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo5.jpg
+2026-05-17 01:57:28,882 - INFO - 检查图片 6: F:/Match/Project/Sugar_painting/Cus_images/photo6.jpg, 存在: True
+2026-05-17 01:57:28,891 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo6.jpg
+2026-05-17 01:57:28,891 - INFO - 检查图片 7: F:/Match/Project/Sugar_painting/Cus_images/photo7.jpg, 存在: True
+2026-05-17 01:57:28,899 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo7.jpg
+2026-05-17 01:57:28,900 - INFO - 检查图片 8: F:/Match/Project/Sugar_painting/Cus_images/photo8.jpg, 存在: True
+2026-05-17 01:57:28,911 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo8.jpg
+2026-05-17 01:57:28,911 - INFO - 检查图片 9: F:/Match/Project/Sugar_painting/Cus_images/photo9.jpg, 存在: True
+2026-05-17 01:57:28,920 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo9.jpg
+2026-05-17 01:57:28,921 - INFO - 检查图片 10: F:/Match/Project/Sugar_painting/Cus_images/photo10.jpg, 存在: True
+2026-05-17 01:57:28,935 - INFO - 加载图片成功: F:/Match/Project/Sugar_painting/Cus_images/photo10.jpg
+2026-05-17 01:57:28,935 - INFO - 图库图片加载完成
+2026-05-17 01:57:30,436 - INFO - 切换到页面: 0
+2026-05-17 01:57:30,439 - INFO - 暂无可预估的GCode文件: F:/Match/Project/Sugar_painting/save/Cus_code/create_gcode79.txt
+2026-05-17 02:03:06,094 - INFO - === generate_image 开始 ===
+2026-05-17 02:03:06,094 - INFO - 开始生成图片，描述：哆唻A梦
+2026-05-17 02:03:06,094 - INFO - AI生成尺寸：300x200px；GCode按原稳定比例转换，不再强制拉满主体外接框
+2026-05-17 02:03:06,095 - INFO - 本次生成配置文件: F:/Match/Project/Sugar_painting/Code/gcode_settings.json
+2026-05-17 02:03:06,096 - INFO - 本次ComfyUI地址: http://127.0.0.1:6006/api
+2026-05-17 02:03:06,096 - INFO - 本次生成保存根目录: F:/Match/Project/Sugar_painting/Code
+2026-05-17 02:03:06,096 - INFO - 本次AI图片目录: F:/Match/Project/Sugar_painting/save/Cus_image
+2026-05-17 02:03:06,097 - INFO - 本次GCode目录: F:/Match/Project/Sugar_painting/save/Cus_code
+2026-05-17 02:03:06,097 - INFO - 本次预览目录: F:/Match/Project/Sugar_painting/save/preview
+2026-05-17 02:03:06,097 - INFO - 本次后台日志文件: F:/Match/Project/Sugar_painting/save/log/sugar_painting_20260517_015714.log
+2026-05-17 02:03:06,098 - INFO - 生成线程已启动
+2026-05-17 02:03:06,099 - INFO - 生成进度: 正在连接ComfyUI服务...
+2026-05-17 02:03:14,984 - INFO - === generate_image 开始 ===
+2026-05-17 02:03:14,984 - INFO - 开始生成图片，描述：哆唻A梦
+2026-05-17 02:03:14,984 - INFO - AI生成尺寸：300x200px；GCode按原稳定比例转换，不再强制拉满主体外接框
+2026-05-17 02:03:14,985 - INFO - 本次生成配置文件: F:/Match/Project/Sugar_painting/Code/gcode_settings.json
+2026-05-17 02:03:14,986 - INFO - 本次ComfyUI地址: http://127.0.0.1:6006/api
+2026-05-17 02:03:14,986 - INFO - 本次生成保存根目录: F:/Match/Project/Sugar_painting/Code
+2026-05-17 02:03:14,986 - INFO - 本次AI图片目录: F:/Match/Project/Sugar_painting/save/Cus_image
+2026-05-17 02:03:14,986 - INFO - 本次GCode目录: F:/Match/Project/Sugar_painting/save/Cus_code
+2026-05-17 02:03:14,987 - INFO - 本次预览目录: F:/Match/Project/Sugar_painting/save/preview
+2026-05-17 02:03:14,987 - INFO - 本次后台日志文件: F:/Match/Project/Sugar_painting/save/log/sugar_painting_20260517_015714.log
+2026-05-17 02:03:14,987 - INFO - 生成线程已启动
+2026-05-17 02:03:14,989 - INFO - 生成进度: 正在连接ComfyUI服务...

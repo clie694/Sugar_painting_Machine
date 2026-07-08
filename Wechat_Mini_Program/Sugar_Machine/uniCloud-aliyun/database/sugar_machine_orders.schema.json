@@ -1,0 +1,60 @@
+{
+	"bsonType": "object",
+	"required": [
+		"userId",
+		"openid",
+		"title",
+		"price",
+		"type",
+		"status",
+		"createdAt",
+		"updatedAt"
+	],
+	"permission": {
+		"read": false,
+		"create": false,
+		"update": false,
+		"delete": false
+	},
+	"properties": {
+		"_id": {
+			"description": "文档ID"
+		},
+		"userId": {
+			"bsonType": "string",
+			"description": "所属用户ID"
+		},
+		"openid": {
+			"bsonType": "string",
+			"description": "微信用户标识"
+		},
+		"title": {
+			"bsonType": "string",
+			"description": "订单标题"
+		},
+		"price": {
+			"bsonType": "double",
+			"description": "订单金额"
+		},
+		"type": {
+			"bsonType": "string",
+			"description": "订单类型"
+		},
+		"status": {
+			"bsonType": "string",
+			"description": "订单状态"
+		},
+		"note": {
+			"bsonType": "string",
+			"description": "备注信息"
+		},
+		"createdAt": {
+			"bsonType": "long",
+			"description": "创建时间"
+		},
+		"updatedAt": {
+			"bsonType": "long",
+			"description": "更新时间"
+		}
+	}
+}
